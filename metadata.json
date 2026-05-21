@@ -1,0 +1,6 @@
+{
+  "name": "Chronic Pain Symptom Log",
+  "description": "A calming, supportive symptom logger and assistant for chronic pain management. Customize daily metrics, log and edit entries, chat with Baymini AI, analyze trends, and export records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
